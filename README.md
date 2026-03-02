@@ -1,4 +1,4 @@
-Meu nome é nDavi Lavorenti,
+Meu nome é Davi Lavorenti,
 estudo no colegio estadual joão de faria pioli, tenho 16 anos
 
 
